@@ -2,6 +2,8 @@
 
 **A story on digital sovereignty and web security**
 
+[Live Demo](https://janalumi.github.io/BerryCache/)
+
 ## The Architecture of Digital Resistance
 
 We live in an era where automated systems and AI scrapers vacuum up digital history by the terabyte, centralising knowledge while letting local infrastructure rot. When a community’s data is left on unmaintained legacy hardware or tied to extractive cloud services, it becomes vulnerable to both systemic neglect and algorithmic extraction.
